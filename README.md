@@ -8,7 +8,7 @@
 ## 파일 구성
 | 파일 | 설명 |
 |---|---|
-| `Project_KDJ.ipynb` | 전처리부터 평가까지 전체 코드 (Google Colab) |
+| `crime_region_random_forest.ipynb` | 전처리부터 평가까지 전체 코드 (Google Colab) |
 | `경찰청_범죄 발생 지역별 통계_20251231.csv` | 원본 데이터 (28KB) |
 | `README.md` | 프로젝트 설명 |
 
@@ -41,6 +41,6 @@
 - 행정 구역 기준이라 도시화된 군(달성군, 기장군 등)과 농촌이 많은 시가 섞여 있다.
 
 ## 실행 방법
-1. `Project_KDJ.ipynb`를 Google Colab에서 연다.
+1. `crime_region_random_forest.ipynb`를 Google Colab에서 연다.
 2. [런타임] → [모두 실행]을 누른다.
 3. [프로젝트 2] 셀에서 [파일 선택]을 눌러 CSV 파일을 올린다.
